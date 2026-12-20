@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# local database with your own demonstration records
+database/*.db
+# extracted copies (the original zips in data/raw are kept)
+data/raw/*.csv
+data/raw/*.txt
+data/raw/*.R

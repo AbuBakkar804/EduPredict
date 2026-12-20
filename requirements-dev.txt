@@ -1,0 +1,6 @@
+# Extra tools for tests and the EDA notebook (not needed on Streamlit Cloud)
+-r requirements.txt
+pytest==9.1.1
+notebook
+ipykernel
+nbconvert
